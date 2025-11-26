@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manojna - Portfolio</title>
+    <!-- Link to external CSS file -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header Section: Contains name, tagline, and theme toggle -->
+    <header>
+        <div class="container header-content">
+            <div class="profile-section">
+                <!-- Placeholder for professional photo -->
+                <div class="profile-photo">
+                    <img src="manu.jpeg.JPG" alt="Profile Photo">
+                </div>
+                <div class="profile-info">
+                    <h1>Manojnae</h1>
+                    <p class="tagline">Aspiring Full Stack Developer</p>
+                </div>
+            </div>
+            <!-- Dark/Light Mode Toggle Button -->
+            <button id="theme-toggle" class="theme-btn" aria-label="Toggle theme">
+                <i class="fas fa-moon"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Main Content Area -->
+    <main>
+        <!-- Bio/About Section -->
+        <section id="about" class="section">
+            <div class="container">
+                <h2 class="section-title">About Me</h2>
+                <p class="bio-text">
+                    Hi! I'm a passionate fresher with a strong foundation in web development and programming. 
+                    I love creating clean, efficient code and building user-friendly applications. 
+                    I'm constantly learning new technologies and looking for opportunities to grow as a developer. 
+                    Let's build something amazing together!
+                </p>
+            </div>
+        </section>
+
+        <!-- Skills Section: Display technical skills -->
+        <section id="skills" class="section">
+            <div class="container">
+                <h2 class="section-title">Skills</h2>
+                <div class="skills-grid">
+                    <!-- Individual skill cards -->
+                    <div class="skill-card">
+                        <i class="fab fa-html5"></i>
+                        <h3>HTML5</h3>
+                    </div>
+                    <div class="skill-card">
+                        <i class="fab fa-css3-alt"></i>
+                        <h3>CSS3</h3>
+                    </div>
+                    <div class="skill-card">
+                        <i class="fab fa-js"></i>
+                        <h3>JavaScript</h3>
+                    </div>
+                    <div class="skill-card">
+                        <i class="fab fa-react"></i>
+                        <h3>React</h3>
+                    </div>
+                    <div class="skill-card">
+                        <i class="fab fa-node"></i>
+                        <h3>Node.js</h3>
+                    </div>
+                    <div class="skill-card">
+                        <i class="fab fa-git-alt"></i>
+                        <h3>Git</h3>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section: Showcase portfolio projects -->
+        <section id="projects" class="section">
+            <div class="container">
+                <h2 class="section-title">Projects</h2>
+                <div class="projects-grid">
+                    <!-- Project Card 1 -->
+                    <div class="project-card">
+                        <h3>E-Commerce Website</h3>
+                        <p>A responsive online shopping platform with product filtering, cart functionality, and checkout process built using HTML, CSS, and JavaScript.</p>
+                        <button class="project-link" data-project="E-Commerce Website">
+                            View Project <i class="fas fa-external-link-alt"></i>
+                        </button>
+                    </div>
+                    <!-- Project Card 2 -->
+                    <div class="project-card">
+                        <h3>Weather Dashboard</h3>
+                        <p>Real-time weather application that fetches data from API, displays current conditions and forecasts with a clean, intuitive interface.</p>
+                        <button class="project-link" data-project="Weather Dashboard">
+                            View Project <i class="fas fa-external-link-alt"></i>
+                        </button>
+                    </div>
+                    <!-- Project Card 3 -->
+                    <div class="project-card">
+                        <h3>Task Management App</h3>
+                        <p>A productivity tool for organizing tasks with features like add, edit, delete, and mark complete. Built with modern JavaScript and local storage.</p>
+                        <button class="project-link" data-project="Task Management App">
+                            View Project <i class="fas fa-external-link-alt"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section: Display contact information -->
+        <section id="contact" class="section">
+            <div class="container">
+                <h2 class="section-title">Get In Touch</h2>
+                <p class="contact-intro">I'd love to hear from you! Feel free to reach out for opportunities or collaborations.</p>
+                <div class="contact-links">
+                    <!-- Email Contact -->
+                    <a href="mailto:johndoe@example.com" class="contact-card">
+                        <i class="fas fa-envelope"></i>
+                        <span>kulalmanojna@gmail.com</span>
+                    </a>
+                    <!-- GitHub Profile -->
+                    <a href="https://github.com/johndoe" target="_blank" class="contact-card">
+                        <i class="fab fa-github"></i>
+                        <span>github.com/manojna</span>
+                    </a>
+                    <!-- LinkedIn Profile -->
+                    <a href="https://linkedin.com/in/johndoe" target="_blank" class="contact-card">
+                        <i class="fab fa-linkedin"></i>
+                        <span>linkedin.com/in/manojna</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer Section -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 John Doe. Built with passion and code.</p>
+        </div>
+    </footer>
+
+    <!-- Link to external JavaScript file -->
+    <script src="script.js"></script>
+</body>
+</html>
